@@ -99,3 +99,19 @@ bug report.
 
 Apache-2.0 ([`LICENSE`](LICENSE)) for weights, code, data and the research record. The base model
 `Qwen/Qwen3.5-4B` is Apache-2.0.
+
+## Data kept outside git (Hugging Face backup)
+
+Files that are not in this repository are in a private HF dataset repo:
+[`Rfetha/HakHukuk-yerel-yedek`](https://huggingface.co/datasets/Rfetha/HakHukuk-yerel-yedek) (2026-12-23). It needs a read token of the `Rfetha` account.
+
+Contents: `outputs/tg_v1` and `outputs/ta_v1` adapters, `data/index` embeddings, the `data/corpus` backup, `data/_ham_ve_ara`, and the git-ignored logs under `outputs/eval`. `YEDEK_GIT/Hukuk-SLM.git.tar` is the full `.git` directory, including commits that no branch on GitHub reaches.
+
+To restore, from the repository root:
+
+```bash
+hf download Rfetha/HakHukuk-yerel-yedek --repo-type dataset --local-dir . --exclude .gitattributes
+sha256sum -c --quiet YEDEK_SHA256.txt   # no output means every file is intact
+```
+
+`.env` (API keys) is not in the backup.
