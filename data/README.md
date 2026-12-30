@@ -146,8 +146,8 @@ Hattın ara çıktıları. Silinebilir (script'le yeniden üretilir) ama pahalı
    0.741 → 0.000. Grounding kazanılırken "bilmiyorum deme" siliniyor.
 3. **Eval-mirror şart.** Eğitimde uygulanan chunk kırpması (900 char) eval'de **birebir**
    uygulanmalı; yoksa model eğitildiğinden uzun bağlamla ölçülür (haksız kıyas).
-4. **Her yeni set EDA ile doğrulanır.** `newmindai/EuroHPC-Legal` kağıt üstünde mükemmeldi
-   (43K, Apache-2.0); örnekleme eşleşmeyen Q&A, uydurma kanunlar ve Osmanlı içeriği çıkardı → reddedildi.
+4. **Her yeni set EDA ile doğrulanır.** Aday setlerden biri kağıt üstünde mükemmeldi
+   (43K, Apache-2.0); örnekleme eşleşmeyen Q&A, mevzuatta bulunmayan kanunlar ve Osmanlı içeriği çıkardı → kullanılmadı.
 5. **Kapsam:** yalnız **yürürlükteki TC mevzuatı.** Ticari kaynak (Lexpera, Kazancı) asla —
    telif zehiri.
 

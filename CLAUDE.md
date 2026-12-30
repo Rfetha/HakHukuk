@@ -220,8 +220,8 @@ remembers. The research record is the most valuable thing here, more than the we
 - **Base = a parameter.** Mecellem stays **cite-only** (ADR-0016/0020) — a CPT foundation base, not an
   assistant; "we beat it" is a category error. TurboQuant is future work and not in llama.cpp; today's lever is
   `--cache-type-k/-v q8_0`.
-- **Data hard rule: EDA-verify every dataset before trusting it** (`newmindai/EuroHPC-Legal` looked great
-  and was garbage). Scope is current Republic-of-Turkey **legislation only**; ground truth = Mevzuat.gov.tr.
+- **Data hard rule: EDA-verify every dataset before trusting it** (one 43K-row candidate looked great on
+  paper, but sampling showed mismatched Q&A pairs, so it was not used). Scope is current Republic-of-Turkey **legislation only**; ground truth = Mevzuat.gov.tr.
   Missing data is produced by grounded synthetic generation (real statute text → LLM pairs → verify).
 - **Live legislation source:** `bedesten.adalet.gov.tr/mevzuat` JSON API (contract in
   [`docs/BEDESTEN_API.md`](docs/BEDESTEN_API.md), probe `scripts/erisim_korpus/bedesten_probe.py`);

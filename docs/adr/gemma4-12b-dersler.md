@@ -36,8 +36,8 @@ girmemişti, emekli hat ağacıyla birlikte silindi ([ADR-0034](kararlar-0027-00
 Ders yalnız bu kayıtta yaşıyor. → `#02`, [ADR-0002](#adr-0002)
 
 **A1.2 Kâğıt üstündeki mükemmellik yalan söyler — her seti EDA ile örnekle.**
-`newmindai/EuroHPC-Legal`: 43K satır, Apache-2.0, kusursuz görünüyordu. Örnekleme eşleşmeyen Q&A,
-uydurma kanunlar ve Osmanlı dönemi içerik çıkardı → **reddedildi.** Bu, "EDA-doğrula" kuralının
+Aday setlerden biri 43K satır, Apache-2.0, kusursuz görünüyordu. Örnekleme eşleşmeyen Q&A,
+mevzuatta bulunmayan kanunlar ve Osmanlı dönemi içerik çıkardı → **kullanılmadı.** Bu, "EDA-doğrula" kuralının
 doğuş anıdır. → [ADR-0005](#adr-0005)
 
 **A1.3 Eğitimden ÖNCE veri-üstü kalite kapısı koy.** Modal'da bir epoch ~$11.5; veriyi
@@ -293,7 +293,7 @@ HF setleri) · **PII maskele** · her seti güvenmeden önce **EDA ile örnekle-
 eksik veri = **grounded sentetik üretim** (gerçek madde → LLM → doğrula) · canlı kaynak =
 `bedesten.adalet.gov.tr` (auth-free, **TR IP şart**).
 
-**Elenenler.** *EuroHPC-Legal* → EDA çöp gösterdi (A1.2). *v0'ın 32K forum verisi* → doğruluğu
+**Elenenler.** *43K satırlık aday set* → EDA'da eşleşmeyen Q&A çıktı (A1.2). *v0'ın 32K forum verisi* → doğruluğu
 düşürdü + kaynaksız olduğu için **puanlanamıyordu bile.** *Osmanlı/Mecelle içerik* → kapsam dışı;
 scope = yürürlükteki TC mevzuatı. *Yerel modelle sentetik üretim bake-off'u* → gereksiz.
 

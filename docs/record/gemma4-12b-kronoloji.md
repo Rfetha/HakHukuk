@@ -40,7 +40,7 @@ gold-yok · M3 boş bağlam · M4 temiz oracle · M5 kör.
 
 ### #01 · ~2026-05/06 — Çerçeve + planlama
 Private repo + proprietary lisans · base Gemma 4 12B · eğitim Modal A100 · veri kuralı: yalnız güncel
-TC mevzuatı, Lexpera/Kazancı **asla**, EDA-doğrula (`newmindai/EuroHPC-Legal` reddedildi — çöp).
+TC mevzuatı, Lexpera/Kazancı **asla**, EDA-doğrula (43K satırlık bir aday set, örneklemede eşleşmeyen Q&A çıkınca kullanılmadı).
 
 ### #02 · 2026-06-07/08 — ⭐ v0 (forum verisi) → BAŞARISIZ
 **Veri:** 29K, `turkish_law_qa_dataset` + `turkish-law-chatbot` (forum).
